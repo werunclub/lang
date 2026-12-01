@@ -5532,8 +5532,12 @@
     "translation": "Login verification code"
   },
   {
-    "id": "登录验证码：%s（请于5分钟内输入）",
+    "id": "短信登录验证码：%s（请于5分钟内输入）",
     "translation": "Your login verification code is %s. Please enter it within 5 minutes.[Walking Event App WeRUN]"
+  },
+  {
+    "id": "邮箱登录验证码：%s（请于5分钟内输入）",
+    "translation": "Your WeRUN login verification code is %s. Please enter it within 5 minutes. If you did not request this, please ignore this email."
   },
   {
     "id": "该账户未绑定电子邮箱，无法设为管理员。请先为该账户添加电子邮箱后重试",
