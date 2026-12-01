@@ -5578,5 +5578,25 @@
   {
     "id": "发现新版本，请更新应用。",
     "translation": "A new version is available. Please update the app."
+  },
+  {
+    "id": "密码须为８至２０个字符",
+    "translation": "Password must be 8–20 characters long."
+  },
+  {
+    "id": "请用半角大小写字母、数字、符号中的至少三种",
+    "translation": "Use 3+ types: A–Z, a–z, 0–9, ASCII symbols."
+  },
+  {
+    "id": "密码不能与个人信息相同",
+    "translation": "Password must not match your personal information."
+  },
+  {
+    "id": "密码过于容易猜测，请更换",
+    "translation": "This password is too easy to guess. Please choose another."
+  },
+  {
+    "id": "密码须为６至２０个字符",
+    "translation": "Password must be 6–20 characters long."
   }
 ]
