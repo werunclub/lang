@@ -5602,5 +5602,13 @@
   {
     "id": "密码须为６至２０个字符",
     "translation": "Password must be 6–20 characters long."
+  },
+  {
+    "id": "商品不在销售期间",
+    "translation": "Purchases are not available at this time."
+  },
+  {
+    "id": "已达到该商品的购买次数上限",
+    "translation": "Purchase limit reached."
   }
 ]
