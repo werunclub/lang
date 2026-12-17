@@ -5614,5 +5614,37 @@
   {
     "id": "已达到该商品的购买次数上限",
     "translation": "Purchase limit reached."
+  },
+  {
+    "id": "该账号已绑定 Apple，请通过 Apple 重新验证后再删除账号",
+    "translation": "This account is linked with Apple. Please re-authenticate with Apple before deleting your account."
+  },
+  {
+    "id": "当前账号不支持该验证方式",
+    "translation": "This verification method is not supported for the current account."
+  },
+  {
+    "id": "请通过 Apple 重新授权后再删除账号",
+    "translation": "Please re-authenticate with Apple before deleting your account."
+  },
+  {
+    "id": "请通过第三方账号重新授权后再删除账号",
+    "translation": "Please re-authenticate with your third-party account before deleting your account."
+  },
+  {
+    "id": "第三方身份验证失败，请重新授权后再试",
+    "translation": "Third-party verification failed. Please re-authenticate and try again."
+  },
+  {
+    "id": "验证的第三方账号与当前账号不一致",
+    "translation": "The verified third-party account does not match the current account."
+  },
+  {
+    "id": "第三方身份验证已过期，请重新授权",
+    "translation": "Third-party verification has expired. Please re-authenticate."
+  },
+  {
+    "id": "当前账号未绑定手机号或邮箱，请使用第三方账号重新验证后删除",
+    "translation": "No phone number or email is linked to this account. Please re-authenticate with a third-party account to delete it."
   }
 ]
